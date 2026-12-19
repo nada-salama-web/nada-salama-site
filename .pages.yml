@@ -1,8 +1,11 @@
 media:
-  - name: media
-    label: الملفات والصور
-    input: files
-    output: /files
+  input: files
+  output: /files
+
+settings:
+  content:
+    merge: true
+
 content:
   - name: home
     label: نصوص الصفحة الرئيسية
@@ -24,12 +27,99 @@ content:
       - name: hero_lead
         label: الفقرة التعريفية تحت العنوان
         type: text
+      - name: hero_area
+        label: المناطق
+        type: string
+      - name: hero_btn_grades
+        label: زرار الصفوف
+        type: string
+      - name: hero_btn_contact
+        label: زرار تواصل
+        type: string
+      - name: plate_kicker
+        label: الكارت - السطر الصغير
+        type: string
+      - name: plate_role
+        label: الكارت - الوصف
+        type: string
+      - name: plate_1
+        label: الكارت - السطر الأول
+        type: string
+      - name: plate_2
+        label: الكارت - السطر الثاني
+        type: string
+      - name: plate_3
+        label: الكارت - السطر الثالث
+        type: string
+      - name: strip_1_title
+        label: الشريط ١ - العنوان
+        type: string
+      - name: strip_1_note
+        label: الشريط ١ - السطر الصغير
+        type: string
+      - name: strip_2_title
+        label: الشريط ٢ - العنوان
+        type: string
+      - name: strip_2_note
+        label: الشريط ٢ - السطر الصغير
+        type: string
+      - name: strip_3_title
+        label: الشريط ٣ - العنوان
+        type: string
+      - name: strip_3_note
+        label: الشريط ٣ - السطر الصغير
+        type: string
+      - name: strip_4_title
+        label: الشريط ٤ - العنوان
+        type: string
+      - name: strip_4_note
+        label: الشريط ٤ - السطر الصغير
+        type: string
+      - name: grades_title
+        label: عنوان قسم الصفوف
+        type: string
+      - name: how_kicker
+        label: طريقة العمل - السطر الصغير
+        type: string
+      - name: how_title
+        label: طريقة العمل - العنوان
+        type: string
+      - name: how_sub
+        label: طريقة العمل - السطر تحت العنوان
+        type: string
+      - name: step_1_title
+        label: خطوة ١ - العنوان
+        type: string
+      - name: step_1_text
+        label: خطوة ١ - الشرح
+        type: string
+      - name: step_2_title
+        label: خطوة ٢ - العنوان
+        type: string
+      - name: step_2_text
+        label: خطوة ٢ - الشرح
+        type: string
+      - name: step_3_title
+        label: خطوة ٣ - العنوان
+        type: string
+      - name: step_3_text
+        label: خطوة ٣ - الشرح
+        type: string
+      - name: step_4_title
+        label: خطوة ٤ - العنوان
+        type: string
+      - name: step_4_text
+        label: خطوة ٤ - الشرح
+        type: string
       - name: contact_title
         label: التواصل - العنوان
         type: string
       - name: contact_text
         label: التواصل - النص
         type: text
+      - name: contact_wa
+        label: التواصل - اسم زرار واتساب
+        type: string
       - name: contact_note
         label: التواصل - السطر الصغير
         type: string
@@ -37,7 +127,7 @@ content:
     label: الصفوف
     type: collection
     path: content/grades
-    filename: '{primary}.json'
+    operations: false
     fields:
       - name: name
         label: اسم الصف
@@ -52,13 +142,25 @@ content:
       - name: plan
         label: خطة الحصص
         type: object
-        list:
-          session: الحصة
-          lesson: الدرس
+        list: true
+        fields:
+          - name: session
+            label: الحصة
+            type: string
+          - name: lesson
+            label: الدرس
+            type: string
       - name: files
         label: ملفات الشرح (PDF)
         type: object
-        list:
-          title: اسم الملف
-          desc: وصف قصير
-          pdf: ملف PDF
+        list: true
+        fields:
+          - name: title
+            label: اسم الملف
+            type: string
+          - name: desc
+            label: وصف قصير
+            type: string
+          - name: pdf
+            label: ملف PDF
+            type: file
