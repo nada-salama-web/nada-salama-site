@@ -123,49 +123,168 @@ content:
       - name: contact_note
         label: التواصل - السطر الصغير
         type: string
+
   - name: grades
     label: الصفوف
-    type: collection
-    path: content/grades
-    format: json
-    filename: "{primary}.json"
-    operations: false
-    view:
-      primary: name
-      fields: [name, line_txt]
-    fields:
-      - name: name
-        label: اسم الصف
-        type: string
-      - name: line_txt
-        label: السطر التعريفي في كارت الصف
-        type: string
-      - name: strands
-        label: محاور المنهج
-        type: string
-        list: true
-      - name: plan
-        label: خطة الحصص
-        type: object
-        list: true
+    type: group
+    items:
+      - name: grade3
+        label: الصف الثالث الابتدائي
+        type: file
+        path: content/grades/grade3.json
         fields:
-          - name: session
-            label: الحصة
+          - name: name
+            label: اسم الصف
             type: string
-          - name: lesson
-            label: الدرس
+          - name: line_txt
+            label: السطر التعريفي في كارت الصف
             type: string
-      - name: files
-        label: ملفات الشرح (PDF)
-        type: object
-        list: true
+          - name: strands
+            label: محاور المنهج
+            type: string
+            list: true
+          - name: plan
+            label: خطة الحصص
+            type: object
+            list: true
+            fields:
+              - name: session
+                label: الحصة
+                type: string
+              - name: lesson
+                label: الدرس
+                type: string
+          - name: files
+            label: ملفات الشرح (PDF)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: اسم الملف
+                type: string
+              - name: desc
+                label: وصف قصير
+                type: string
+              - name: pdf
+                label: ملف PDF
+                type: file
+      - name: grade4
+        label: الصف الرابع الابتدائي
+        type: file
+        path: content/grades/grade4.json
         fields:
-          - name: title
-            label: اسم الملف
+          - name: name
+            label: اسم الصف
             type: string
-          - name: desc
-            label: وصف قصير
+          - name: line_txt
+            label: السطر التعريفي في كارت الصف
             type: string
-          - name: pdf
-            label: ملف PDF
-            type: file
+          - name: strands
+            label: محاور المنهج
+            type: string
+            list: true
+          - name: plan
+            label: خطة الحصص
+            type: object
+            list: true
+            fields:
+              - name: session
+                label: الحصة
+                type: string
+              - name: lesson
+                label: الدرس
+                type: string
+          - name: files
+            label: ملفات الشرح (PDF)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: اسم الملف
+                type: string
+              - name: desc
+                label: وصف قصير
+                type: string
+              - name: pdf
+                label: ملف PDF
+                type: file
+      - name: grade5
+        label: الصف الخامس الابتدائي
+        type: file
+        path: content/grades/grade5.json
+        fields:
+          - name: name
+            label: اسم الصف
+            type: string
+          - name: line_txt
+            label: السطر التعريفي في كارت الصف
+            type: string
+          - name: strands
+            label: محاور المنهج
+            type: string
+            list: true
+          - name: plan
+            label: خطة الحصص
+            type: object
+            list: true
+            fields:
+              - name: session
+                label: الحصة
+                type: string
+              - name: lesson
+                label: الدرس
+                type: string
+          - name: files
+            label: ملفات الشرح (PDF)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: اسم الملف
+                type: string
+              - name: desc
+                label: وصف قصير
+                type: string
+              - name: pdf
+                label: ملف PDF
+                type: file
+      - name: grade6
+        label: الصف السادس الابتدائي
+        type: file
+        path: content/grades/grade6.json
+        fields:
+          - name: name
+            label: اسم الصف
+            type: string
+          - name: line_txt
+            label: السطر التعريفي في كارت الصف
+            type: string
+          - name: strands
+            label: محاور المنهج
+            type: string
+            list: true
+          - name: plan
+            label: خطة الحصص
+            type: object
+            list: true
+            fields:
+              - name: session
+                label: الحصة
+                type: string
+              - name: lesson
+                label: الدرس
+                type: string
+          - name: files
+            label: ملفات الشرح (PDF)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: اسم الملف
+                type: string
+              - name: desc
+                label: وصف قصير
+                type: string
+              - name: pdf
+                label: ملف PDF
+                type: file
