@@ -1,0 +1,64 @@
+media:
+  - name: media
+    label: الملفات والصور
+    input: files
+    output: /files
+content:
+  - name: home
+    label: نصوص الصفحة الرئيسية
+    type: file
+    path: content/home.json
+    fields:
+      - name: hero_eyebrow
+        label: السطر الصغير فوق العنوان
+        type: string
+      - name: hero_title_1
+        label: العنوان - الكلمة الأولى
+        type: string
+      - name: hero_title_hl
+        label: العنوان - الكلمة المميزة
+        type: string
+      - name: hero_title_2
+        label: العنوان - باقي العنوان
+        type: string
+      - name: hero_lead
+        label: الفقرة التعريفية تحت العنوان
+        type: text
+      - name: contact_title
+        label: التواصل - العنوان
+        type: string
+      - name: contact_text
+        label: التواصل - النص
+        type: text
+      - name: contact_note
+        label: التواصل - السطر الصغير
+        type: string
+  - name: grades
+    label: الصفوف
+    type: collection
+    path: content/grades
+    filename: '{primary}.json'
+    fields:
+      - name: name
+        label: اسم الصف
+        type: string
+      - name: line_txt
+        label: السطر التعريفي في كارت الصف
+        type: string
+      - name: strands
+        label: محاور المنهج
+        type: string
+        list: true
+      - name: plan
+        label: خطة الحصص
+        type: object
+        list:
+          session: الحصة
+          lesson: الدرس
+      - name: files
+        label: ملفات الشرح (PDF)
+        type: object
+        list:
+          title: اسم الملف
+          desc: وصف قصير
+          pdf: ملف PDF
