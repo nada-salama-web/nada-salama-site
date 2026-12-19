@@ -732,3 +732,6 @@ table.schedule tbody tr:nth-child(even) { background: #FDFAF3; }
   * { transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+.audience-chips { margin-top: -8px; }
+.audience-chips .chip { font-size: 14px; padding: 7px 16px; }

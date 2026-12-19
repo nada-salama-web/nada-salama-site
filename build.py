@@ -206,6 +206,21 @@ def index():
     </div>
   </section>
 
+  <section class="section" id="audience">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">{H['audience_kicker']}</span>
+        <h2>{H['audience_title']}</h2>
+        <p>{H['audience_text']}</p>
+      </div>
+      <div class="chips audience-chips">
+        <span class="chip">{ICONS['pin']}{H['audience_place_1']}</span>
+        <span class="chip">{ICONS['pin']}{H['audience_place_2']}</span>
+        <span class="chip">{ICONS['pin']}{H['audience_place_3']}</span>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="contact">
     <div class="container">
       <div class="contact">

@@ -111,6 +111,24 @@ content:
       - name: step_4_text
         label: خطوة ٤ - الشرح
         type: string
+      - name: audience_kicker
+        label: لمين - السطر الصغير
+        type: string
+      - name: audience_title
+        label: لمين - العنوان
+        type: string
+      - name: audience_text
+        label: لمين - النص
+        type: text
+      - name: audience_place_1
+        label: لمين - البلد الأول
+        type: string
+      - name: audience_place_2
+        label: لمين - البلد الثاني
+        type: string
+      - name: audience_place_3
+        label: لمين - البلد الثالث
+        type: string
       - name: contact_title
         label: التواصل - العنوان
         type: string
