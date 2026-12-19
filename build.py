@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """يبني الصفحة الرئيسية + صفحات الصفوف الأربعة."""
 import os
-from lib import ICONS, head, header, footer, NAME, BRAND, PHONE, PHONE_INTL, FAVICON
+from lib import ICONS, head, header, footer, NAME, BRAND, PHONE, PHONE_INTL, FAVICON, wa
 
 import json
 
@@ -121,6 +121,7 @@ def index():
                 "حصص لغة عربية أونلاين لأبناء المصريين في الخارج — المنهج المصري، الترم التاني، للصفوف من الثالث إلى السادس الابتدائي.",
                 "home")
     html += header("home")
+    WA_HOME = wa("السلام عليكم أستاذة ندى، عايزة أحجز لولادي حصة عربي أونلاين. ممكن أعرف المواعيد والتفاصيل؟")
     html += f"""
 <main>
   <section class="hero">
@@ -230,7 +231,7 @@ def index():
         </div>
         <div class="contact-actions">
           <a class="btn btn-light" href="tel:{PHONE}">{ICONS['phone']}<span dir="ltr">{PHONE}</span></a>
-          <a class="btn btn-turq" href="https://wa.me/{PHONE_INTL}" target="_blank" rel="noopener">{ICONS['chat']}{H['contact_wa']}</a>
+          <a class="btn btn-turq" href="{WA_HOME}" target="_blank" rel="noopener">{ICONS['chat']}{H['contact_wa']}</a>
           <span class="contact-note">{H['contact_note']}</span>
         </div>
       </div>
@@ -269,6 +270,7 @@ def grade_page(g):
                 f"صفحة {g['name']} على المنهج المصري — الترم التاني: المواعيد، ملفات الشرح والتدريبات، ولينك الحصة.",
                 "grade")
     html += header("grades")
+    WA_GRADE = wa("السلام عليكم أستاذة ندى، عايزة أحجز لولادي في " + g['name'] + ". ممكن أعرف المواعيد والتفاصيل؟")
     html += f"""
 <main>
   <section class="page-hero" style="--accent:{g['accent']}">
@@ -298,7 +300,7 @@ def grade_page(g):
           <div class="panel-head"><h2>المواعيد</h2></div>
           <div class="open-schedule">
             <p class="open-schedule-text">المواعيد على الخاص</p>
-            <a class="btn btn-turq" href="https://wa.me/{PHONE_INTL}" target="_blank" rel="noopener">{ICONS['chat']}تواصل</a>
+            <a class="btn btn-turq" href="{WA_GRADE}" target="_blank" rel="noopener">{ICONS['chat']}تواصل</a>
           </div>
         </div>
 
@@ -327,7 +329,7 @@ def grade_page(g):
           </ul>
           <div class="side-cta">
             <a class="btn btn-primary" href="tel:{PHONE}">احجز مكان</a>
-            <a class="btn btn-ghost" href="https://wa.me/{PHONE_INTL}" target="_blank" rel="noopener">اسأل على واتساب</a>
+            <a class="btn btn-ghost" href="{WA_GRADE}" target="_blank" rel="noopener">اسأل على واتساب</a>
           </div>
         </div>
 

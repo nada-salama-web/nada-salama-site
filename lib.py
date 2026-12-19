@@ -3,6 +3,13 @@
 
 PHONE = "01558402308"
 PHONE_INTL = "201558402308"
+
+from urllib.parse import quote
+
+def wa(text):
+    """رابط واتساب برسالة جاهزة."""
+    return "https://wa.me/%s?text=%s" % (PHONE_INTL, quote(text, safe=""))
+
 NAME = "أ/ ندى سلامه"
 BRAND = "سلسلة التفوق في اللغة العربية"
 BRAND_SHORT = "سلسلة التفوق"
