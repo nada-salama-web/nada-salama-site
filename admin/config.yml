@@ -1,0 +1,208 @@
+backend:
+  name: git-gateway
+  branch: main
+locale: ar
+media_folder: files
+public_folder: /files
+site_url: https://nada-salama.netlify.app
+display_url: https://nada-salama.netlify.app
+collections:
+- name: home
+  label: نصوص الصفحة الرئيسية
+  files:
+  - name: home
+    label: الصفحة الرئيسية
+    file: content/home.json
+    fields:
+    - label: السطر الصغير فوق العنوان
+      name: hero_eyebrow
+      widget: string
+      required: false
+    - label: العنوان - الكلمة الأولى
+      name: hero_title_1
+      widget: string
+      required: false
+    - label: العنوان - الكلمة المميزة
+      name: hero_title_hl
+      widget: string
+      required: false
+    - label: العنوان - باقي العنوان
+      name: hero_title_2
+      widget: string
+      required: false
+    - label: الفقرة التعريفية تحت العنوان
+      name: hero_lead
+      widget: string
+      required: false
+    - label: المناطق
+      name: hero_area
+      widget: string
+      required: false
+    - label: زرار الصفوف
+      name: hero_btn_grades
+      widget: string
+      required: false
+    - label: زرار تواصل
+      name: hero_btn_contact
+      widget: string
+      required: false
+    - label: الكارت - السطر الصغير
+      name: plate_kicker
+      widget: string
+      required: false
+    - label: الكارت - الوصف
+      name: plate_role
+      widget: string
+      required: false
+    - label: الكارت - السطر الأول
+      name: plate_1
+      widget: string
+      required: false
+    - label: الكارت - السطر الثاني
+      name: plate_2
+      widget: string
+      required: false
+    - label: الكارت - السطر الثالث
+      name: plate_3
+      widget: string
+      required: false
+    - label: الشريط ١ - العنوان
+      name: strip_1_title
+      widget: string
+      required: false
+    - label: الشريط ١ - السطر الصغير
+      name: strip_1_note
+      widget: string
+      required: false
+    - label: الشريط ٢ - العنوان
+      name: strip_2_title
+      widget: string
+      required: false
+    - label: الشريط ٢ - السطر الصغير
+      name: strip_2_note
+      widget: string
+      required: false
+    - label: الشريط ٣ - العنوان
+      name: strip_3_title
+      widget: string
+      required: false
+    - label: الشريط ٣ - السطر الصغير
+      name: strip_3_note
+      widget: string
+      required: false
+    - label: الشريط ٤ - العنوان
+      name: strip_4_title
+      widget: string
+      required: false
+    - label: الشريط ٤ - السطر الصغير
+      name: strip_4_note
+      widget: string
+      required: false
+    - label: عنوان قسم الصفوف
+      name: grades_title
+      widget: string
+      required: false
+    - label: طريقة العمل - السطر الصغير
+      name: how_kicker
+      widget: string
+      required: false
+    - label: طريقة العمل - العنوان
+      name: how_title
+      widget: string
+      required: false
+    - label: طريقة العمل - السطر تحت العنوان
+      name: how_sub
+      widget: string
+      required: false
+    - label: خطوة ١ - العنوان
+      name: step_1_title
+      widget: string
+      required: false
+    - label: خطوة ١ - الشرح
+      name: step_1_text
+      widget: string
+      required: false
+    - label: خطوة ٢ - العنوان
+      name: step_2_title
+      widget: string
+      required: false
+    - label: خطوة ٢ - الشرح
+      name: step_2_text
+      widget: string
+      required: false
+    - label: خطوة ٣ - العنوان
+      name: step_3_title
+      widget: string
+      required: false
+    - label: خطوة ٣ - الشرح
+      name: step_3_text
+      widget: string
+      required: false
+    - label: خطوة ٤ - العنوان
+      name: step_4_title
+      widget: string
+      required: false
+    - label: خطوة ٤ - الشرح
+      name: step_4_text
+      widget: string
+      required: false
+    - label: التواصل - العنوان
+      name: contact_title
+      widget: string
+      required: false
+    - label: التواصل - النص
+      name: contact_text
+      widget: string
+      required: false
+    - label: التواصل - اسم زرار واتساب
+      name: contact_wa
+      widget: string
+      required: false
+    - label: التواصل - السطر الصغير
+      name: contact_note
+      widget: string
+      required: false
+- name: grades
+  label: الصفوف
+  folder: content/grades
+  create: false
+  identifier_field: name
+  fields:
+  - label: اسم الصف
+    name: name
+    widget: string
+  - label: السطر التعريفي في كارت الصف
+    name: line_txt
+    widget: string
+  - label: محاور المنهج
+    name: strands
+    widget: list
+    field:
+      label: محور
+      name: strand
+      widget: string
+  - label: خطة الحصص
+    name: plan
+    widget: list
+    fields:
+    - label: الحصة
+      name: session
+      widget: string
+    - label: الدرس
+      name: lesson
+      widget: string
+  - label: ملفات الشرح (PDF)
+    name: files
+    widget: list
+    required: false
+    fields:
+    - label: اسم الملف
+      name: title
+      widget: string
+    - label: وصف قصير
+      name: desc
+      widget: string
+      required: false
+    - label: ملف PDF
+      name: pdf
+      widget: file
