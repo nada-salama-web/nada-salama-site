@@ -19,6 +19,11 @@ jobs:
         with:
           python-version: '3.11'
       - run: python3 build.py
+      - name: publish to surge (primary link for Egypt)
+        run: npx --yes surge ./dist nada-salama.surge.sh
+        env:
+          SURGE_LOGIN: ${{ secrets.SURGE_LOGIN }}
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
