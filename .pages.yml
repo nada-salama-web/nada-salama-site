@@ -127,7 +127,12 @@ content:
     label: الصفوف
     type: collection
     path: content/grades
+    format: json
+    filename: "{primary}.json"
     operations: false
+    view:
+      primary: name
+      fields: [name, line_txt]
     fields:
       - name: name
         label: اسم الصف
